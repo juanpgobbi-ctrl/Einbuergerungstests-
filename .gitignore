@@ -1,0 +1,4 @@
+tools/work/
+.claude/
+__pycache__/
+node_modules/
