@@ -1,0 +1,65 @@
+învățate
+azi
+răspunsuri în total
+Exersează
+Greșelile mele
+Test simulat
+Cele mai greșite
+Nr.
+Întrebare
+Greșeli
+Încă niciuna.
+Setări
+Amestecă răspunsurile
+Mai multe info
+Notă de studiu neoficială
+Închide
+Exportă progresul
+Importă progresul
+Șterge progresul meu
+Ștergi tot progresul și greșelile? Acțiunea nu poate fi anulată.
+Da, șterge
+Anulează
+Corect
+Corect · învățată
+Greșit
+Următoarea
+Vezi rezultatul
+Test simulat {i}/33
+Încă nicio greșeală
+Aici apar toate întrebările la care ai greșit măcar o dată, chiar și după ce le-ai învățat.
+Mergi la Exersează
+Toate cele {n} întrebări învățate
+Fă un test simulat sau resetează progresul pentru încă o tură.
+Promovat
+Nepromovat
+Sunt necesare 17 răspunsuri corecte
+Greșite
+Alt test simulat
+Înapoi la Exersează
+{n} la rând
+Progres exportat
+Progres importat
+Fișierul nu este un export de progres
+Mai sunt {n} răspunsuri corecte până o înveți
+Comută la modul întunecat
+Comută la modul luminos
+Acest browser nu îți poate salva progresul. Folosește Setări → Exportă progresul înainte să închizi.
+Runda {r} din 3
+Mai sunt {n} întrebări în această rundă
+Tradu
+Ascunde traducerea
+Traducerea nu este încă disponibilă
+Land (stat federal)
+Limbă
+Pregătește-te pentru testul de cetățenie germană
+Alege limba
+În ce land dai testul?
+Exersezi cele 300 de întrebări generale plus cele 10 ale landului tău.
+Începe
+O întrebare e învățată după 3 răspunsuri corecte. Greșelile nu scad nimic.
+Informații legale și confidențialitate
+Aceasta nu este o aplicație oficială. Nu are legătură cu BAMF sau cu vreo autoritate.
+Întrebări: catalogul oficial al BAMF (versiunea din 07.05.2025).
+Schimbă landul
+Land schimbat

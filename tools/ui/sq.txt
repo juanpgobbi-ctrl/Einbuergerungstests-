@@ -1,0 +1,65 @@
+të mësuara
+sot
+përgjigje gjithsej
+Ushtrime
+Gabimet e mia
+Test prove
+Më të gabuarat
+Nr.
+Pyetja
+Gabime
+Asnjë ende.
+Cilësimet
+Përziej përgjigjet
+Më shumë info
+Shënim mësimi jozyrtar
+Mbyll
+Eksporto progresin
+Importo progresin
+Fshi progresin tim
+Të fshihet i gjithë progresi dhe gabimet? Kjo nuk mund të zhbëhet.
+Po, fshije
+Anulo
+Saktë
+Saktë · e mësuar
+Gabim
+Tjetra
+Shiko rezultatin
+Test {i}/33
+Ende pa gabime
+Këtu mblidhen të gjitha pyetjet ku ke gabuar të paktën një herë, edhe pasi i ke mësuar.
+Shko te ushtrimet
+Të gjitha {n} pyetjet u mësuan
+Bëj një test prove ose fshi progresin për një raund të ri.
+Kaloi
+Nuk kaloi
+Duhen 17 përgjigje të sakta
+Të gabuara
+Një test tjetër prove
+Kthehu te ushtrimet
+{n} radhazi
+Progresi u eksportua
+Progresi u importua
+Ky skedar nuk është eksport progresi
+Edhe {n} përgjigje të sakta për ta mësuar
+Kalo në modalitetin e errët
+Kalo në modalitetin e çelët
+Ky shfletues nuk mund ta ruajë progresin. Përdor Cilësimet → Eksporto progresin para se ta mbyllësh.
+Raundi {r} nga 3
+Kanë mbetur {n} pyetje në këtë raund
+Përkthe
+Fshih përkthimin
+Përkthimi nuk është ende i disponueshëm
+Landi (shteti federal)
+Gjuha
+Përgatitu për testin gjerman të shtetësisë
+Zgjidh gjuhën
+Në cilin land do ta japësh testin?
+Ushtrohesh me 300 pyetjet e përgjithshme plus 10 pyetjet e landit tënd.
+Fillo
+Një pyetje quhet e mësuar pas 3 përgjigjeve të sakta. Gabimet nuk zbresin asgjë.
+Informacion ligjor dhe privatësia
+Ky nuk është aplikacion zyrtar. Nuk ka lidhje me BAMF-in apo me ndonjë autoritet.
+Pyetjet: katalogu zyrtar i BAMF-it (versioni 07.05.2025).
+Ndrysho landin
+Landi u ndryshua

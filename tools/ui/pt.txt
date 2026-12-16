@@ -1,0 +1,65 @@
+aprendidas
+hoje
+respondidas no total
+Praticar
+Meus erros
+Simulado
+Mais erradas
+N.º
+Pergunta
+Erros
+Nenhuma ainda.
+Configurações
+Misturar respostas
+Mais info
+Nota de estudo não oficial
+Fechar
+Exportar progresso
+Importar progresso
+Apagar meu progresso
+Apagar todo o progresso e os erros? Não é possível desfazer.
+Sim, apagar
+Cancelar
+Correto
+Correto · aprendida
+Errado
+Próxima
+Ver resultado
+Simulado {i}/33
+Ainda sem erros
+Aqui ficam todas as perguntas que você já respondeu errado alguma vez, mesmo depois de aprendê-las.
+Ir para Praticar
+Todas as {n} perguntas aprendidas
+Faça um simulado ou apague o progresso para mais uma volta.
+Aprovado
+Não aprovado
+São necessárias 17 respostas corretas
+Erradas
+Outro simulado
+Voltar a Praticar
+{n} seguidas
+Progresso exportado
+Progresso importado
+Este arquivo não é uma exportação de progresso
+Faltam {n} respostas corretas para aprendê-la
+Mudar para modo escuro
+Mudar para modo claro
+Este navegador não consegue salvar o progresso. Use Configurações → Exportar progresso antes de fechar.
+Rodada {r} de 3
+Faltam {n} perguntas nesta rodada
+Traduzir
+Ocultar tradução
+Tradução ainda não disponível
+Estado federal
+Idioma
+Prepare-se para o teste de naturalização alemão
+Escolha o seu idioma
+Em que estado federal você fará o teste?
+Você pratica as 300 perguntas gerais e as 10 do seu estado.
+Começar
+Uma pergunta conta como aprendida após 3 respostas corretas. Os erros não descontam nada.
+Aviso legal e privacidade
+Este não é um app oficial. Não tem ligação com o BAMF nem com nenhuma autoridade.
+Perguntas: catálogo oficial do BAMF (versão de 07.05.2025).
+Mudar estado federal
+Estado federal alterado

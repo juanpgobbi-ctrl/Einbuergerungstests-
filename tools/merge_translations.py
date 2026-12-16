@@ -69,6 +69,8 @@ def merge_ui(lang: str, en: dict) -> int:
              if k in en and good_str(v) and sorted(PLACEHOLDER.findall(v)) == sorted(PLACEHOLDER.findall(en[k]))}
     dest = ROOT / "data" / "ui" / f"{lang}.json"
     dest.parent.mkdir(parents=True, exist_ok=True)
+    if dest.exists():  # hand-written strings (tools/ui) win; agents only fill gaps
+        clean = {**clean, **load(dest)}
     with open(dest, "w", encoding="utf-8") as f:
         json.dump(clean, f, ensure_ascii=False, separators=(",", ":"))
     return len(clean)

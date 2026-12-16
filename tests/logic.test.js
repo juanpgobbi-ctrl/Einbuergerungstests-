@@ -115,3 +115,17 @@ test("sanitize drops unknown ids, prototype keys and bad numbers", () => {
   assert.equal(L.sanitize(null, IDS), null);
   assert.equal(L.sanitize({ q: [] }, IDS), null);
 });
+
+test("my mistakes cycles through every missed question, learned or not, once per pass", () => {
+  const s = L.blank();
+  const ids = ["G1", "G2", "G3", "G4", "G5"];
+  for (const id of ids) L.applyAnswer(s, id, false, 1);
+  for (const id of ids.slice(0, 4)) for (let i = 0; i < 3; i++) L.applyAnswer(s, id, true, 2); // G1–G4 learned, G5 still needs 3
+  const shown = [];
+  for (let i = 0; i < 5; i++) {
+    const q = L.pick(s, ALL, "errors", shown, rand0);
+    shown.push(q.id);
+    L.markShown(s, "errors", q.id);
+  }
+  assert.deepEqual([...shown].sort(), ids);
+});

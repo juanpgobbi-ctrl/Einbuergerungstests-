@@ -1,0 +1,65 @@
+megtanult
+ma
+összes válasz
+Gyakorlás
+Hibáim
+Próbateszt
+Leggyakoribb hibák
+Sz.
+Kérdés
+Hibák
+Még nincs.
+Beállítások
+Válaszok keverése
+Több infó
+Nem hivatalos tanulási jegyzet
+Bezárás
+Haladás exportálása
+Haladás importálása
+Haladásom törlése
+Törlöd az összes haladást és hibát? Ez nem vonható vissza.
+Igen, törlöm
+Mégse
+Helyes
+Helyes · megtanulva
+Helytelen
+Tovább
+Eredmény megtekintése
+Teszt {i}/33
+Még nincs hiba
+Itt gyűlik minden kérdés, amelyre legalább egyszer rosszul válaszoltál – akkor is, ha később megtanultad.
+Irány a gyakorlás
+Minden kérdés megtanulva ({n})
+Írj egy próbatesztet, vagy töröld a haladást egy új körhöz.
+Sikeres
+Sikertelen
+17 helyes válasz szükséges
+Hibásak
+Új próbateszt
+Vissza a gyakorláshoz
+{n} egymás után
+Haladás exportálva
+Haladás importálva
+Ez a fájl nem haladás-export
+Még {n} helyes válasz a megtanuláshoz
+Sötét mód
+Világos mód
+Ez a böngésző nem tudja menteni a haladást. Bezárás előtt használd: Beállítások → Haladás exportálása.
+{r}. kör a 3-ból
+Ebben a körben még {n} kérdés van hátra
+Fordítás
+Fordítás elrejtése
+A fordítás még nem érhető el
+Tartomány (szövetségi állam)
+Nyelv
+Készülj fel a német állampolgársági tesztre
+Válassz nyelvet
+Melyik tartományban teszed le a tesztet?
+A 300 általános kérdést és a tartományod 10 kérdését gyakorolod.
+Kezdés
+Egy kérdés 3 helyes válasz után számít megtanultnak. A hibák nem vonnak le semmit.
+Jogi információk és adatvédelem
+Ez nem hivatalos alkalmazás. Nem kapcsolódik a BAMF-hoz vagy bármely hatósághoz.
+Kérdések: a BAMF hivatalos katalógusa (2025.05.07-i állapot).
+Tartomány módosítása
+Tartomány módosítva

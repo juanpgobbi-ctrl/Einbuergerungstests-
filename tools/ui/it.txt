@@ -1,0 +1,65 @@
+imparate
+oggi
+risposte in totale
+Esercizio
+I miei errori
+Simulazione
+Più sbagliate
+N.
+Domanda
+Errori
+Ancora nessuna.
+Impostazioni
+Mescola le risposte
+Più info
+Nota di studio non ufficiale
+Chiudi
+Esporta progressi
+Importa progressi
+Azzera i miei progressi
+Cancellare tutti i progressi e gli errori? L'operazione non si può annullare.
+Sì, cancella
+Annulla
+Corretto
+Corretto · imparata
+Sbagliato
+Avanti
+Vedi risultato
+Simulazione {i}/33
+Ancora nessun errore
+Qui trovi ogni domanda a cui hai risposto male almeno una volta, anche dopo averla imparata.
+Vai all'esercizio
+Tutte le {n} domande imparate
+Fai una simulazione o azzera i progressi per un altro giro.
+Superato
+Non superato
+Servono 17 risposte corrette
+Sbagliate
+Un'altra simulazione
+Torna all'esercizio
+{n} di fila
+Progressi esportati
+Progressi importati
+Questo file non è un'esportazione dei progressi
+Ancora {n} risposte corrette per impararla
+Passa alla modalità scura
+Passa alla modalità chiara
+Questo browser non può salvare i progressi. Usa Impostazioni → Esporta progressi prima di chiudere.
+Turno {r} di 3
+{n} domande rimaste in questo turno
+Traduci
+Nascondi traduzione
+Traduzione non ancora disponibile
+Land (stato federato)
+Lingua
+Preparati al test di naturalizzazione tedesco
+Scegli la tua lingua
+In quale Land farai il test?
+Ti eserciti sulle 300 domande generali più le 10 del tuo Land.
+Inizia
+Una domanda è imparata dopo 3 risposte corrette. Gli errori non tolgono nulla.
+Note legali e privacy
+Questa non è un'app ufficiale. Non è collegata al BAMF né ad alcuna autorità.
+Domande: catalogo ufficiale del BAMF (aggiornato al 07.05.2025).
+Cambia Land
+Land cambiato

@@ -1,0 +1,65 @@
+apprises
+aujourd'hui
+réponses au total
+S'entraîner
+Mes erreurs
+Examen blanc
+Les plus ratées
+N°
+Question
+Erreurs
+Aucune pour l'instant.
+Paramètres
+Mélanger les réponses
+Plus d'infos
+Note d'apprentissage non officielle
+Fermer
+Exporter la progression
+Importer la progression
+Réinitialiser ma progression
+Supprimer toute la progression et les erreurs ? C'est irréversible.
+Oui, supprimer
+Annuler
+Correct
+Correct · apprise
+Faux
+Suivante
+Voir le résultat
+Examen blanc {i}/33
+Aucune erreur pour l'instant
+Toutes les questions auxquelles tu as mal répondu au moins une fois sont réunies ici, même après les avoir apprises.
+Aller à l'entraînement
+Les {n} questions sont apprises
+Fais un examen blanc ou réinitialise ta progression pour un nouveau tour.
+Réussi
+Non réussi
+17 bonnes réponses nécessaires
+Ratées
+Un autre examen blanc
+Retour à l'entraînement
+{n} d'affilée
+Progression exportée
+Progression importée
+Ce fichier n'est pas une exportation de progression
+Encore {n} bonnes réponses pour l'apprendre
+Passer en mode sombre
+Passer en mode clair
+Ce navigateur ne peut pas enregistrer ta progression. Utilise Paramètres → Exporter la progression avant de fermer.
+Tour {r} sur 3
+{n} questions restantes dans ce tour
+Traduire
+Masquer la traduction
+Traduction pas encore disponible
+Land (État fédéré)
+Langue
+Prépare-toi au test de naturalisation allemand
+Choisis ta langue
+Dans quel Land passeras-tu le test ?
+Tu t'entraînes sur les 300 questions générales et les 10 questions de ton Land.
+Commencer
+Une question est apprise après 3 bonnes réponses. Les erreurs n'enlèvent rien.
+Mentions légales et confidentialité
+Ce n'est pas une application officielle. Elle n'est liée ni au BAMF ni à aucune autorité.
+Questions : catalogue officiel du BAMF (état au 07.05.2025).
+Changer de Land
+Land modifié

@@ -1,0 +1,65 @@
+opanowane
+dziś
+odpowiedzi łącznie
+Ćwiczenia
+Moje błędy
+Test próbny
+Najczęściej mylone
+Nr
+Pytanie
+Błędy
+Jeszcze brak.
+Ustawienia
+Mieszaj odpowiedzi
+Więcej informacji
+Nieoficjalna notatka do nauki
+Zamknij
+Eksportuj postęp
+Importuj postęp
+Usuń mój postęp
+Usunąć cały postęp i błędy? Tego nie można cofnąć.
+Tak, usuń
+Anuluj
+Dobrze
+Dobrze · opanowane
+Źle
+Dalej
+Zobacz wynik
+Test {i}/33
+Jeszcze bez błędów
+Tutaj trafiają wszystkie pytania, na które choć raz odpowiedziano źle — nawet po ich opanowaniu.
+Przejdź do ćwiczeń
+Opanowano wszystkie pytania ({n})
+Zrób test próbny albo zresetuj postęp, aby zacząć kolejną rundę.
+Zdany
+Niezdany
+Potrzeba 17 poprawnych odpowiedzi
+Błędne
+Kolejny test próbny
+Wróć do ćwiczeń
+{n} z rzędu
+Postęp wyeksportowany
+Postęp zaimportowany
+Ten plik nie jest eksportem postępu
+Brakuje poprawnych odpowiedzi: {n}
+Włącz tryb ciemny
+Włącz tryb jasny
+Ta przeglądarka nie może zapisać postępu. Przed zamknięciem użyj Ustawienia → Eksportuj postęp.
+Runda {r} z 3
+Pozostało pytań w tej rundzie: {n}
+Przetłumacz
+Ukryj tłumaczenie
+Tłumaczenie jeszcze niedostępne
+Kraj związkowy
+Język
+Przygotuj się do niemieckiego testu na obywatelstwo
+Wybierz język
+W którym kraju związkowym zdajesz test?
+Ćwiczysz 300 pytań ogólnych i 10 pytań twojego kraju związkowego.
+Start
+Pytanie jest opanowane po 3 poprawnych odpowiedziach. Błędy niczego nie cofają.
+Informacje prawne i prywatność
+To nie jest oficjalna aplikacja. Nie jest powiązana z BAMF ani żadnym urzędem.
+Pytania: oficjalny katalog BAMF (stan na 07.05.2025).
+Zmień kraj związkowy
+Kraj związkowy zmieniony

@@ -1,0 +1,65 @@
+öğrenildi
+bugün
+toplam cevap
+Alıştırma
+Hatalarım
+Deneme sınavı
+En çok yanlış yapılanlar
+No.
+Soru
+Hata
+Henüz yok.
+Ayarlar
+Cevapları karıştır
+Daha fazla bilgi
+Resmî olmayan öğrenme notu
+Kapat
+İlerlemeyi dışa aktar
+İlerlemeyi içe aktar
+İlerlememi sıfırla
+Tüm ilerleme ve hatalar silinsin mi? Bu işlem geri alınamaz.
+Evet, sil
+İptal
+Doğru
+Doğru · öğrenildi
+Yanlış
+Sonraki
+Sonucu gör
+Deneme {i}/33
+Henüz hata yok
+Bir kez bile yanlış cevapladığın her soru burada toplanır, öğrendikten sonra bile.
+Alıştırmaya git
+{n} sorunun hepsi öğrenildi
+Bir deneme sınavı yap ya da yeni bir tur için ilerlemeni sıfırla.
+Geçti
+Geçemedi
+17 doğru cevap gerekli
+Yanlışlar
+Yeni deneme sınavı
+Alıştırmaya dön
+Üst üste {n}
+İlerleme dışa aktarıldı
+İlerleme içe aktarıldı
+Bu dosya bir ilerleme yedeği değil
+Öğrenmek için {n} doğru cevap daha
+Karanlık moda geç
+Aydınlık moda geç
+Bu tarayıcı ilerlemeni kaydedemiyor. Kapatmadan önce Ayarlar → İlerlemeyi dışa aktar'ı kullan.
+Tur {r} / 3
+Bu turda {n} soru kaldı
+Çevir
+Çeviriyi gizle
+Çeviri henüz mevcut değil
+Eyalet
+Dil
+Alman vatandaşlık testine hazırlan
+Dilini seç
+Testi hangi eyalette gireceksin?
+300 genel soruyu ve eyaletinin 10 sorusunu çalışırsın.
+Başla
+Bir soru 3 doğru cevaptan sonra öğrenilmiş sayılır. Yanlışlar hiçbir şeyi geri almaz.
+Yasal bilgiler ve gizlilik
+Bu resmî bir uygulama değildir. BAMF veya herhangi bir resmî kurumla bağlantısı yoktur.
+Sorular: BAMF resmî soru kataloğu (07.05.2025 itibarıyla).
+Eyaleti değiştir
+Eyalet değiştirildi

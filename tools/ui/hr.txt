@@ -1,0 +1,65 @@
+naučeno
+danas
+ukupno odgovora
+Vježbanje
+Moje greške
+Probni test
+Najčešće greške
+Br.
+Pitanje
+Greške
+Još nema.
+Postavke
+Miješaj odgovore
+Više informacija
+Neslužbena bilješka za učenje
+Zatvori
+Izvezi napredak
+Uvezi napredak
+Obriši moj napredak
+Obrisati sav napredak i greške? To se ne može poništiti.
+Da, obriši
+Odustani
+Točno
+Točno · naučeno
+Netočno
+Dalje
+Pogledaj rezultat
+Test {i}/33
+Još nema grešaka
+Ovdje se skupljaju sva pitanja na koja je barem jednom dan pogrešan odgovor, čak i nakon što su naučena.
+Idi na vježbanje
+Naučena sva pitanja ({n})
+Riješi probni test ili obriši napredak za novi krug.
+Položeno
+Nije položeno
+Potrebno je 17 točnih odgovora
+Pogrešni
+Još jedan probni test
+Natrag na vježbanje
+{n} zaredom
+Napredak izvezen
+Napredak uvezen
+Ova datoteka nije izvoz napretka
+Još točnih odgovora do učenja: {n}
+Tamni način
+Svijetli način
+Ovaj preglednik ne može spremiti napredak. Prije zatvaranja upotrijebi Postavke → Izvezi napredak.
+Krug {r} od 3
+Preostalo pitanja u ovom krugu: {n}
+Prevedi
+Sakrij prijevod
+Prijevod još nije dostupan
+Savezna pokrajina
+Jezik
+Pripremi se za njemački test za državljanstvo
+Odaberi jezik
+U kojoj saveznoj pokrajini polažeš test?
+Vježbaš 300 općih pitanja i 10 pitanja svoje pokrajine.
+Počni
+Pitanje je naučeno nakon 3 točna odgovora. Greške ništa ne poništavaju.
+Pravne informacije i privatnost
+Ovo nije službena aplikacija. Nije povezana s BAMF-om niti s bilo kojim tijelom vlasti.
+Pitanja: službeni katalog BAMF-a (stanje 07.05.2025).
+Promijeni pokrajinu
+Pokrajina promijenjena

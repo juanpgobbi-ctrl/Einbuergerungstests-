@@ -67,8 +67,10 @@
   function pick(state, questions, mode, recent, rand) {
     const list = pool(state, questions, mode);
     if (!list.length) return null;
-    const tier = tierOf(state, list);
-    const inTier = list.filter(q => needOf(state, q.id) === tier);
+    // "My mistakes" reviews every question ever missed, learned or not: no tiers there.
+    const isErr = mode === "errors";
+    const tier = isErr ? 0 : tierOf(state, list);
+    const inTier = isErr ? list : list.filter(q => needOf(state, q.id) === tier);
     const key = mode === "errors" ? "errors" : "learn";
     let r = state.rounds[key];
     if (!r || r.tier !== tier) r = state.rounds[key] = { tier, seen: [] };

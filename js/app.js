@@ -236,7 +236,7 @@
   function showQuestion(q) {
     infoOpen = false; showTr = false; cur = q; picked = null;
     order = S().shuffle ? L.shuffled(4, Math.random) : [0, 1, 2, 3];
-    if (q && q.a.join() === IMG_BILD.join()) order = [0, 1, 2, 3];
+    if (q && q.img) order = [0, 1, 2, 3]; // answers refer to labels in the picture
     view = q ? "q" : "empty"; animateNext = true; render();
   }
   function nextQuestion() {
